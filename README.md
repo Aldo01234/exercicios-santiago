@@ -1,0 +1,1 @@
+Aldo, tuema F21, eu achei as atividades bem dificeis, a maioria eu peguei um exemplo do chatgpt para entender como faz mas eu gostei porque aprendi algumas novas propriedades bem uteis e achei bem divertido pra ser sinsero.
